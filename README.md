@@ -1,6 +1,6 @@
 Hi, I'm Gayathri T. P
 
-**Oracle Develper| Data Engineering | Microsoft Fabric | PySpark | Python | Oracle SQL & PL/SQL | Airflow**
+**Oracle Developer | Data Engineering | Microsoft Fabric | PySpark**
 📍 Gold Coast, Queensland, Australia
 
 ---
@@ -64,17 +64,17 @@ I enjoy solving real business problems: optimizing data processing, designing re
 
 ## Technical Skills
 
-**Data Engineering:** Microsoft Fabric (Lakehouse, Notebooks, Data pipelines), PySpark, Delta Lake, Databricks, Apache Airflow, ETL design, medallion architecture
-**Databases:** Oracle 19c, Oracle SQL & PL/SQL, PostgreSQL, T-SQL, SQLite, SQLAlchemy
-**Programming:** Python, FastAPI
-**Reporting:** Power BI, Jasper Reports
-**DevOps and Tools:** Docker, Jenkins, Azure DevOps CI/CD, Git and GitHub
+**Data Engineering:** Microsoft Fabric (Lakehouse, Notebooks, Data pipelines), PySpark, Delta Lake, Databricks, Apache Airflow, ETL design, medallion architecture.
+**Databases: ** Oracle Database(11g, 12c, 19c), Oracle SQL & PL/SQL, PostgreSQL, T-SQL, SQLite, SQLAlchemy.
+**Programming:** Python, FastAPI.
+**Reporting:** Power BI, Jasper Reports.
+**DevOps and Tools:** Docker, Jenkins, Azure DevOps CI/CD, Git and GitHub.
 
 ---
 
 ## Professional Strengths
 
-Oracle Applications R12 support | Incident and production issue management | SLA and KPI-driven delivery | User training and client support | Agile collaboration
+Oracle Developer (SQL, PL/SQL, Oracle Applications R12) | Production issue debugging and incident management | SLA and KPI-driven delivery | User training and client support | Agile collaboration
 
 ---
 
@@ -83,7 +83,7 @@ Oracle Applications R12 support | Incident and production issue management | SLA
 🔗 LinkedIn: [linkedin.com/in/gayathri-tp-557bb4116](https://www.linkedin.com/in/gayathri-tp-557bb4116)
 📍 Gold Coast, Queensland, Australia
 
-**Open to:** Data Engineering | Backend Python Development | Oracle + Python Hybrid Roles | Application Support (Modern Stack)
+**Open to:** Oracle Development | Data Engineering | Backend Python Development | Oracle + Python Hybrid Roles | Application Support (Modern Stack)
 Connect With Me
 
 
