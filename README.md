@@ -20,7 +20,7 @@ I enjoy solving real business problems: optimizing data processing, designing re
 ## Data Engineering Projects
 
 ### Payroll Data Engineering on Microsoft Fabric (Bronze, Silver, Gold)
-🔗 GitHub: <fabric-repo-link>
+🔗 GitHub: https://github.com/tpgayathritp/fabric-payroll-medallion.git
 *Microsoft Fabric, PySpark, Delta Lake, T-SQL, Power BI*
 
 - End-to-end payroll pipeline on Microsoft Fabric using the medallion architecture, with Delta tables in a Lakehouse.
@@ -30,14 +30,6 @@ I enjoy solving real business problems: optimizing data processing, designing re
 - Orchestrated the layers with a Fabric Data pipeline and built a Power BI semantic model and report for payroll analysis by department.
 - Also explored: Oracle-to-Fabric migration, Open Mirroring, Eventstreams, OneLake Shortcuts, table Clone, optimization and monitoring, and security.
 
-### Airflow ETL Pipeline: Bronze, Silver, Gold Warehouse
-🔗 GitHub: <airflow-repo-link>
-*Apache Airflow (CeleryExecutor), PostgreSQL, SQLAlchemy, Redis, Docker*
-
-- Containerized ETL pipeline with Bronze, Silver and Gold layers in PostgreSQL.
-- Orchestrated workflows with Airflow DAGs, with automated schema creation and SQL transformations.
-- Built modular, reusable ETL functions.
-- Resolved container networking and volume persistence issues.
 
 ### PySpark ETL Pipeline (Medallion Architecture)
 🔗 GitHub: https://github.com/tpgayathritp/etl-pyspark-project
